@@ -1,0 +1,23 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [2.320041, 48.8588897]},
+            "properties": {
+                "osm_id": 1234,
+                "osm_type": "N",
+                "osm_key": "place",
+                "osm_value": "house",
+                "type": "house",
+                "housenumber": "35",
+                "street": "Rue de Bourgogne",
+                "postcode": "75007",
+                "city": "Paris",
+                "state": "Île-de-France",
+                "country": "France",
+                "countrycode": "FR"
+            }
+        }
+    ]
+}

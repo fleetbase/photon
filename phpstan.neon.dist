@@ -1,0 +1,6 @@
+parameters:
+    level: 8
+    paths:
+        - server/src
+    scanFiles:
+        - server/stubs/fleetops.php
