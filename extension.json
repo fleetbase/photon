@@ -1,9 +1,55 @@
 {
-    "name": "photon",
-    "version": "0.0.1",
+    "name": "Photon",
+    "version": "0.1.0",
     "description": "Photon (OpenStreetMap) geocoding provider for Fleetbase",
     "repository": "https://github.com/fleetbase/photon",
     "license": "AGPL-3.0-or-later",
     "author": "Fleetbase Pte Ltd <hello@fleetbase.io>",
-    "api": "composer.json"
+    "api": "composer.json",
+    "compat": {
+        "console": ">=0.10.0 <1.0.0",
+        "api": "^2.1",
+        "extensions": {
+            "@fleetbase/fleetops-engine": ">=0.8.0 <1.0.0"
+        }
+    },
+    "listing": {
+        "subtitle": "Geocode with Photon and OpenStreetMap data, with no Google account",
+        "description": "docs/listing.md",
+        "promotional_text": "Look up addresses and coordinates in Fleet-Ops with Photon: an open-source geocoder built for search as you type.",
+        "category": "fleet-management",
+        "tags": [
+            "photon",
+            "geocoding",
+            "geocoder",
+            "openstreetmap",
+            "address-lookup",
+            "self-hosted"
+        ],
+        "languages": [
+            "en"
+        ],
+        "icon": "magnifying-glass-location",
+        "hosting": "both",
+        "copyright": "Fleetbase Pte Ltd",
+        "links": {
+            "website": "https://fleetbase.io",
+            "support": "https://github.com/fleetbase/fleetbase/discussions",
+            "privacy": "https://fleetbase.io/privacy",
+            "terms": "https://fleetbase.io/terms"
+        },
+        "highlights": [
+            "Address and coordinate lookups in Fleet-Ops through Photon, with no Google account",
+            "Built for search as you type, and tolerant of typing mistakes",
+            "The public Komoot server, your own server or a hosted service",
+            "Keeps working when the server does not have your language",
+            "A test lookup before you save"
+        ],
+        "setup_steps": [
+            "Open System admin, then Platform, then Maps & routing",
+            "Under Geocoder, choose Photon",
+            "Enter your server URL if you do not use the public one, and the languages it has",
+            "Try an address with Test lookup, then save"
+        ]
+    }
 }

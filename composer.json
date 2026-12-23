@@ -1,6 +1,6 @@
 {
     "name": "fleetbase/photon-api",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "Photon (OpenStreetMap) geocoding provider for Fleetbase",
     "keywords": [
         "fleetbase",
@@ -42,6 +42,11 @@
         "psr-4": {
             "Fleetbase\\Photon\\Tests\\": "server/tests/"
         }
+    },
+    "archive": {
+        "exclude": [
+            "/server/stubs"
+        ]
     },
     "minimum-stability": "dev",
     "prefer-stable": true,

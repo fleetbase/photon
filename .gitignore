@@ -1,4 +1,5 @@
 /vendor/
+/.fleetbase/
 composer.lock
 /coverage/
 .phpunit.result.cache
